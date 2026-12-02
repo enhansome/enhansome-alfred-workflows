@@ -198,7 +198,7 @@
             "open_issues": 9,
             "owner": "gharlan",
             "repo": "alfred-github-workflow",
-            "stars": 2917,
+            "stars": 2918,
             "topics": [
               "alfred",
               "alfred-workflow",
@@ -434,7 +434,7 @@
             "open_issues": 8,
             "owner": "Kapeli",
             "repo": "Dash-Alfred-Workflow",
-            "stars": 350,
+            "stars": 349,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:47.165Z"
@@ -1545,7 +1545,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "alfy",
-            "stars": 2655,
+            "stars": 2654,
             "topics": [
               "alfred",
               "alfred-workflow",
@@ -2053,7 +2053,7 @@
             "open_issues": 11,
             "owner": "deanishe",
             "repo": "alfred-searchio",
-            "stars": 309,
+            "stars": 310,
             "topics": [
               "alfred",
               "alfred-workflow",
@@ -2852,7 +2852,7 @@
             "id": 11881031,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T17:31:29Z",
+            "last_commit": "2026-12-02T13:48:28Z",
             "open_issues": 35,
             "owner": "ruedap",
             "repo": "alfred-font-awesome-workflow",
@@ -4350,7 +4350,7 @@
             "open_issues": 14,
             "owner": "zenorocha",
             "repo": "alfred-workflows",
-            "stars": 12220,
+            "stars": 12218,
             "topics": []
           },
           "first_seen": "2026-08-28T05:35:47.165Z"
@@ -4414,7 +4414,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:08:00.883Z",
+    "last_updated": "2026-12-02T16:59:42.582Z",
     "original_repository_info": {
       "archived": false,
       "description": "Amazing Alfred Workflows",
@@ -4423,7 +4423,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-05-01T19:22:22Z",
-      "open_issues": 4,
+      "open_issues": 5,
       "owner": "gendotnew",
       "repo": "alfred-workflows",
       "stars": 2781,
